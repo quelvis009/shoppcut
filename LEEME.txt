@@ -1,0 +1,43 @@
+PLUG-SHOP PRO 1.2  -  44 Musik Group
+
+COMPILAR EN GITHUB
+1. Crea un repositorio nuevo y sube TODO el contenido de esta carpeta.
+2. Si la carpeta .github no se sube: Add file > Create new file, escribe
+   .github/workflows/build.yml como nombre y pega el contenido de build.yml.
+3. Pestaña Actions > Compilar Plug-shop Pro. Al terminar en verde, descarga
+   el archivo PlugShopPro-VST3.
+4. Copia "Plug-shop Pro.vst3" en C:\Program Files\Common Files\VST3
+5. En FL Studio: Options > Manage plugins > Find installed plugins.
+   Ponlo como EFECTO en una pista del mixer.
+
+AJUSTES DE FL STUDIO (una sola vez)
+Abre el plugin y en el menú de la flecha (arriba a la izquierda de su ventana):
+ a) DESMARCA "Smart disable". Si queda marcado, FL apaga el plugin cuando
+    tocas fuera y deja de sonar.
+ b) Si la barra espaciadora no responde dentro del plugin, activa la opción de
+    prioridad del teclado para el plugin (en los ajustes del wrapper:
+    "Keep focus" / "Typing Keyboard Priority").
+
+USARLO
+- Barra espaciadora (con el plugin seleccionado): reproduce o para.
+- "Seguir a FL": al dar play en FL, el plugin suena sincronizado.
+- "Sincronizado FL": usa el BPM del proyecto en tiempo real.
+- Pestaña Reverb: tipo de sala, decay, tiempo (pre-delay), amplitud y filtros.
+- Cargar audio: arrástralo a la ventana, usa "Abrir audio", o "Transferir" y dale play en FL.
+- Tocar / Generar / Atrás (deshace).
+- Secuencia: clic pone o quita candado. Clic derecho edita corte, tono, largo,
+  reversa, stutter o silencio.
+- Candado en cada perilla: no cambia con "FX al azar" ni al cargar presets.
+- FX al azar: si está encendido, Generar también cambia los efectos sin candado.
+- Onda: arrastra las líneas verdes para mover los cortes.
+- EQ: arrastra los puntos, rueda del ratón = ancho, doble clic = apagar banda.
+- Corta graves / Corta agudos: dos perillas de filtro.
+- Formant: derecha = voz más fina, izquierda = más grave. No actúa en modo Cinta.
+- Arrastrar MIDI: suéltalo en el piano roll.
+  "cortes"  = notas que tocan los cortes dentro del plugin.
+  "melodía" = las notas musicales, para doblarlas con un sintetizador.
+- Presets propios: botón Guardar. Quedan en %APPDATA%\44 Musik Group\Plug-shop Pro
+
+TOCAR EL PLUGIN CON NOTAS MIDI EN FL
+El engranaje del plugin > pon un "MIDI input port" (ej. 1). Agrega un canal
+"MIDI Out" con ese mismo puerto y escribe las notas ahí.
